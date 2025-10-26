@@ -19,6 +19,8 @@ fi
 
 if [ $? -eq 0 ]; then
   echo "Process $pid on port $port was successfully killed"
+  exit 0
 else
   echo "Failed to kill process $pid on port $port"
+  exit 1
 fi
